@@ -53,7 +53,7 @@ dependencies:
     required: false
 ```
 
-## Getting registered economy provider
+# Getting registered economy provider
 
 ```java
 @Override
